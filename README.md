@@ -1,16 +1,47 @@
-## Hi there 👋
+## Hello there!
+# About Me
 
-<!--
-**VatsalSolanki-01/VatsalSolanki-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Vatsal, a Computer Science graduate with a strong interest in DevOps and backend engineering. I enjoy building reliable systems, automating workflows, and working with modern infrastructure tools. My focus is on creating scalable applications and improving development processes through automation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# What I Do
+
+• Build backend applications using Go  
+• Containerize applications using Docker  
+• Create CI/CD pipelines using Jenkins  
+• Work with Linux systems and cloud environments  
+• Continuously learn and implement DevOps practices through projects
+
+---
+
+# Tech Stack
+
+**Programming Language**
+
+Go
+
+**DevOps & Tools**
+
+Docker  
+Jenkins  
+Git  
+GitHub  
+Linux  
+
+**Concepts**
+
+CI/CD  
+Containerization  
+Backend Development  
+REST APIs
+
+---
+
+# Let's Connect
+
+Email: your-email@example.com  
+
+LinkedIn: https://linkedin.com/in/your-linkedin  
+
+Portfolio: https://your-portfolio-link
