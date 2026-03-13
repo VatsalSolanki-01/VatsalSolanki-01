@@ -40,8 +40,8 @@ REST APIs
 
 # Let's Connect
 
-Email: your-email@example.com  
+Email: solanki.vatsal009@gmail.com  
 
-LinkedIn: https://linkedin.com/in/your-linkedin  
+LinkedIn: https://www.linkedin.com/in/vatsal-solanki19/
 
-Portfolio: https://your-portfolio-link
+Portfolio: https://VatsalSolanki-01.github.io
